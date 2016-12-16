@@ -11,7 +11,7 @@ Bulgur makes *data presentations*, which aim at making an argumentative point th
 
 ## Data presentation = visualizations + slides
 
-A *data presentation* is composed of one or several *visualizations*.
+A *data presentation* is composed of one or several *visualizations* and some slides that make use of them.
 
 ## Visualization : dataset + vis type
 
