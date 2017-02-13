@@ -4,9 +4,9 @@
 
 Timeline data needs to be represented by `csv` files, tabular text files in which columns are separated by commas.
 
-In this csv files, each row must represent a time object, which can be an event or a timespan.
+In these csv files, each row must represent a time object, which can be an event or a timespan.
 
-Here are the basic columns needed to display the timeline (columns names can be mapped in the tool) :
+Here are the columns needed to display the timeline (columns names can be mapped in the tool) :
 
 | column name | required | type of value | description |
 | ----------- | -------- | ------------- | ----------- |
@@ -39,4 +39,52 @@ Then click on `File > download as > csv`.
 
 # Map
 
+## What data formats can I use ?
+
+Two formats can be used for presenting geographical data in the tool.
+
+### csv data
+
+TODO
+
+### geoJSON data
+
+## What tools can I use ?
+
+### [GeoJSON.io](http://geojson.io)
+
+TODO
+
+### [Libre Office](http://fr.libreoffice.org/) 
+
+TODO
+
+### [FramaCalc](https://framacalc.org/)
+
+TODO
+
+### [Google Spreadsheet](https://docs.google.com/spreadsheets/)
+
+TODO
+
 # Network
+
+## What data formats can I use ?
+
+TODO
+
+Network data can be understood by the tool in three formats :
+
+* `gexf`
+* `graphML`
+* `json`
+
+## What tools can I use ?
+
+### [Gephi](https://gephi.org/)
+
+Todo
+
+### [Graph Commons](https://graphcommons.com/)
+
+Todo
